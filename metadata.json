@@ -1,0 +1,6 @@
+{
+  "name": "مطعم أبو زيد — موظف المطعم",
+  "description": "موظف المطعم الذكي لمطعم أبو زيد بنزلة السمان للرد على الزبائن وعرض المنيو وأخذ الطلبات وإرسالها عبر واتساب.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
